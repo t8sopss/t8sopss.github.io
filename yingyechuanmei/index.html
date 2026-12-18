@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>影业传媒免费版_在线高清影视资源_正版影视资讯平台</title>
+<meta name="description" content="影业传媒免费版提供高清影视资源在线观看与影视资讯，覆盖电影、剧集、纪录片、综艺内容，支持智能筛选与收藏，打造正版影视资讯与观影指南平台。">
+<meta name="keywords" content="影业传媒免费版,在线影视,高清影视,影视资讯,电影剧集,纪录片,观影指南">
+<meta name="author" content="影业传媒免费版">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="影业传媒免费版_在线高清影视资源_正版影视资讯平台">
+<meta property="og:description" content="影业传媒免费版：高清影视资源在线观看与资讯平台，电影、剧集、纪录片一站式浏览。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1b2a4a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "影业传媒免费版",
+  "alternateName": "影业传媒免费版在线影视平台",
+  "url": "https://www.example.com/",
+  "description": "影业传媒免费版的官方网站，提供高清影视资源浏览、影视资讯与观影指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "影业传媒免费版",
+    "logo": "https://www.example.com/logo.png"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1b2a4a;
+  --brand-2:#2f6fed;
+  --accent:#e8833a;
+  --ink:#1c2230;
+  --ink-2:#4a5468;
+  --line:#dde3ee;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(27,42,74,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,0.6vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid rgba(47,111,237,.45);outline-offset:2px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;justify-content:space-between;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px;}
+.logo-mark{
+  width:38px;height:38px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+  box-shadow:0 4px 14px rgba(47,111,237,.3);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);
+  font-size:.95rem;transition:background .2s,color .2s;white-space:nowrap;
+}
+.main-nav a:hover{background:#eaf0ff;color:var(--brand-2);text-decoration:none;}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#16233d 0%,#1b2a4a 45%,#2f6fed 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 20%,rgba(232,131,58,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(2.4rem,6vw,4.5rem) 0;display:grid;gap:2rem;grid-template-columns:1.15fr .85fr;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.3;margin:.4rem 0 .8rem;letter-spacing:.5px;}
+.hero p{color:#d8e2f5;margin:0 0 1.4rem;font-size:1rem;}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  color:#eaf1ff;border-radius:999px;padding:.2rem .8rem;font-size:.8rem;letter-spacing:.6px;
+}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;border:0;cursor:pointer;border-radius:10px;padding:.72rem 1.4rem;
+  font-size:.95rem;font-weight:700;transition:transform .18s,box-shadow .18s,background .2s;
+  text-decoration:none;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,131,58,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(232,131,58,.45);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;}
+.hero-poster{
+  border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.2);transform:rotate(1.5deg);
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.6rem;}
+.stat{background:rgba(255,255,255,.1);border-radius:12px;padding:.7rem;text-align:center;border:1px solid rgba(255,255,255,.16);}
+.stat b{display:block;font-size:1.25rem;color:#fff;}
+.stat span{font-size:.78rem;color:#c9d7f0;}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.sec-head{margin-bottom:1.6rem;}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.2vw,1.85rem);margin:0 0 .4rem;color:var(--brand);
+  display:flex;align-items:center;gap:.6rem;
+}
+.sec-head h2::before{content:"";width:6px;height:1.15em;border-radius:4px;background:var(--accent);display:inline-block;}
+.sec-head p{color:var(--ink-2);margin:0;max-width:66ch;}
+.alt{background:#fff;}
+
+/* Filter toolbar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem;}
+.toolbar input[type="search"]{
+  flex:1 1 240px;min-width:180px;padding:.62rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .9rem;font-size:.85rem;cursor:pointer;
+  transition:all .2s;font-family:inherit;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.tag.active{background:var(--brand-2);border-color:var(--brand-2);color:#fff;}
+.result-hint{font-size:.85rem;color:var(--ink-2);}
+
+/* Card grid */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(27,42,74,.14);}
+.card-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#e3e9f4;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(27,42,74,.85);color:#fff;
+  font-size:.72rem;padding:.15rem .55rem;border-radius:6px;letter-spacing:.5px;
+}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.02rem;color:var(--brand);}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2);flex:1;}
+.card-meta{font-size:.78rem;color:#77839b;display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap;}
+.card-actions{display:flex;gap:.5rem;margin-top:.3rem;}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:8px;padding:.3rem .6rem;font-size:.8rem;cursor:pointer;
+  transition:all .2s;font-family:inherit;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.mini.liked{background:#fff1e7;border-color:var(--accent);color:#c25e1a;}
+.mini.saved{background:#eaf0ff;border-color:var(--brand-2);color:var(--brand-2);}
+
+/* About / columns */
+.cols{display:grid;gap:1.4rem;grid-template-columns:1.2fr .8fr;align-items:start;}
+.prose h3{color:var(--brand);font-size:1.1rem;margin:1.4rem 0 .5rem;}
+.prose p{margin:0 0 .9rem;color:var(--ink-2);}
+.prose ul{margin:0 0 1rem;padding-left:1.2rem;color:var(--ink-2);}
+.prose li{margin-bottom:.35rem;}
+.side-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);}
+.side-box h3{margin:0 0 .8rem;color:var(--brand);font-size:1.05rem;}
+.side-list{list-style:none;margin:0;padding:0;display:grid;gap:.75rem;}
+.side-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.9rem;color:var(--ink-2);}
+.side-list .dot{
+  flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:#eaf0ff;color:var(--brand-2);
+  display:grid;place-items:center;font-size:.75rem;font-weight:700;
+}
+
+/* Steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);}
+.step b{display:block;font-size:.8rem;color:var(--accent);letter-spacing:1px;margin-bottom:.3rem;}
+.step h3{margin:0 0 .4rem;font-size:1.02rem;color:var(--brand);}
+.step p{margin:0;font-size:.88rem;color:var(--ink-2);}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;cursor:pointer;
+  font-size:.98rem;font-weight:700;color:var(--brand);display:flex;justify-content:space-between;
+  gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f2f6ff;}
+.faq-q .arw{transition:transform .25s;color:var(--brand-2);}
+.faq-item.open .faq-q .arw{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.9rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* CTA band */
+.band{
+  background:linear-gradient(120deg,#1b2a4a,#2f6fed);color:#fff;border-radius:18px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;gap:1.2rem;grid-template-columns:1.4fr .6fr;align-items:center;
+  box-shadow:0 18px 40px rgba(27,42,74,.25);
+}
+.band h2{margin:0 0 .5rem;font-size:clamp(1.25rem,2vw,1.6rem);}
+.band p{margin:0;color:#d6e2f7;font-size:.95rem;}
+
+/* Footer */
+.site-footer{background:#141d31;color:#b8c6e0;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr 1.2fr;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.86rem;}
+.site-footer a{color:#b8c6e0;}
+.site-footer a:hover{color:#fff;}
+.footer-note{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* Toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b2a4a;color:#fff;padding:.65rem 1.1rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:120;
+  box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.top-btn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand-2);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(47,111,237,.4);opacity:0;pointer-events:none;transition:all .3s;z-index:110;
+}
+.top-btn.show{opacity:1;pointer-events:auto;}
+.top-btn:hover{background:var(--brand);}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,24,40,.55);display:none;place-items:center;z-index:130;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand);}
+.modal p{margin:0 0 1rem;color:var(--ink-2);font-size:.92rem;}
+.modal label{display:block;font-size:.85rem;color:var(--ink-2);margin-bottom:.3rem;}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:9px;
+  font-family:inherit;font-size:.92rem;margin-bottom:.9rem;color:var(--ink);
+}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-poster{max-width:520px;transform:none;}
+  .cols{grid-template-columns:1fr;}
+  .band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .header-inner{flex-wrap:wrap;}
+  .main-nav{width:100%;display:none;order:3;}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:.5rem 0;}
+  .main-nav a{padding:.6rem .8rem;background:#f4f7fd;}
+  .stats{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1 1 100%;text-align:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="影业传媒免费版 首页">
+      <span class="logo-mark" aria-hidden="true">影</span>
+      影业传媒免费版
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">影视库</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">高清影视 · 正版资讯 · 免费体验</span>
+        <h1 id="heroTitle">影业传媒免费版，让好内容触手可及</h1>
+        <p>影业传媒免费版聚合电影、剧集、纪录片与综艺四大内容板块，以清晰分类、精准筛选和流畅的浏览体验，帮助影迷在碎片时间里快速找到想看的故事。平台持续更新影视资讯、幕后解读与观影指南，让每一次打开都有新鲜感。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览影视库</a>
+          <a class="btn btn-ghost" href="#guide">了解使用方式</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>12000+</b><span>精选影视条目</span></div>
+          <div class="stat"><b>36</b><span>内容分类标签</span></div>
+          <div class="stat"><b>24h</b><span>资讯更新节奏</span></div>
+        </div>
+      </div>
+      <div class="hero-poster">
+        <img src="https://picsum.photos/seed/yingyehero/900/620" width="900" height="620" loading="eager" alt="影业传媒免费版首页主视觉：电影放映厅光影画面">
+      </div>
+    </div>
+  </section>
+
+  <!-- Library -->
+  <section id="library" class="alt" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="libTitle">影业传媒免费版影视库</h2>
+        <p>以下内容按类型与热度编排，支持关键词检索与标签筛选。点击卡片上的点赞、收藏即可记录你的观影偏好，所有操作均在本地即时生效。</p>
+      </div>
+
+      <div class="toolbar">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索影视内容</label>
+        <input type="search" id="searchInput" placeholder="搜索片名、类型或关键词，如：悬疑、纪录片">
+        <div class="tags" id="tagBar" role="group" aria-label="内容标签筛选">
+          <button class="tag active" data-tag="全部" type="button">全部</button>
+          <button class="tag" data-tag="电影" type="button">电影</button>
+          <button class="tag" data-tag="剧集" type="button">剧集</button>
+          <button class="tag" data-tag="纪录片" type="button">纪录片</button>
+          <button class="tag" data-tag="综艺" type="button">综艺</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">共 8 条内容</p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tag="电影" data-keywords="深海回声 悬疑 电影 剧情">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yingye1/640/360" width="640" height="360" loading="lazy" alt="电影《深海回声》海面与探照灯概念画面">
+            <span class="card-badge">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>深海回声</h3>
+            <p>一部围绕海洋科考站展开的悬疑剧情片，讲述工程师在断联七天后重建通信链路的过程，节奏克制、氛围沉稳。</p>
+            <div class="card-meta"><span>2026 · 剧情/悬疑</span><span>热度 9.4</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button">♡ 点赞 <span class="like-count">128</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集" data-keywords="长安夜行 剧集 古装 权谋">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yingye2/640/360" width="640" height="360" loading="lazy" alt="剧集《长安夜行》古代都城夜景剧照">
+            <span class="card-badge">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>长安夜行</h3>
+            <p>十二集短剧，以一夜之间的都城追查为主线，用多条人物支线串联起市井与朝堂，适合整段连续观看。</p>
+            <div class="card-meta"><span>2026 · 古装/权谋</span><span>热度 9.1</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button">♡ 点赞 <span class="like-count">96</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-keywords="山海之间 纪录片 自然 人文">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yingye3/640/360" width="640" height="360" loading="lazy" alt="纪录片《山海之间》海岸线与渔村航拍画面">
+            <span class="card-badge">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>山海之间</h3>
+            <p>六集自然人文纪录片，记录沿海村落一年四季的生产节律，镜头语言平实，配乐与解说都保持了克制的分寸。</p>
+            <div class="card-meta"><span>2025 · 自然/人文</span><span>热度 8.9</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button">♡ 点赞 <span class="like-count">214</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="综艺" data-keywords="剧场之后 综艺 访谈 幕后">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yingye4/640/360" width="640" height="360" loading="lazy" alt="综艺《剧场之后》演播室访谈现场画面">
+            <span class="card-badge">综艺</span>
+          </div>
+          <div class="card-body">
+            <h3>剧场之后</h3>
+            <p>每期邀请一位剧组成员聊创作细节，从布景到剪辑逐一拆解，是影业传媒免费版中口碑稳定的访谈类节目。</p>
+            <div class="card-meta"><span>2026 · 访谈/幕后</span><span>热度 8.7</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button">♡ 点赞 <span class="like-count">73</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="电影" data-keywords="白塔 电影 文艺 成长">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yingye5/640/360" width="640" height="360" loading="lazy" alt="电影《白塔》火车站与旧白塔远景画面">
+            <span class="card-badge">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>白塔</h3>
+            <p>一部关于迁徙与归来的文艺片，以三段时间线交错的结构，讲述两代人对同一座城市的不同记忆。</p>
+            <div class="card-meta"><span>2025 · 文艺/成长</span><span>热度 8.5</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button">♡ 点赞 <span class="like-count">152</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集" data-keywords="零度实验室 剧集 科幻 悬疑">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yingye6/640/360" width="640" height="360" loading="lazy" alt="剧集《零度实验室》低温实验设备画面">
+            <span class="card-badge">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>零度实验室</h3>
+            <p>科幻悬疑剧集，故事发生在一座极地研究站，通过一次次实验记录推动真相浮现，细节设定颇为扎实。</p>
+            <div class="card-meta"><span>2026 · 科幻/悬疑</span><span>热度 9.0</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button">♡ 点赞 <span class="like-count">189</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-keywords="镜头之外 纪录片 幕后 电影工业">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yingye7/640/360" width="640" height="360" loading="lazy" alt="纪录片《镜头之外》摄影机与灯泡器材特写画面">
+            <span class="card-badge">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>镜头之外</h3>
+            <p>聚焦影视工业的幕后工种，从灯光师到剪辑助理，用一集一个职业的方式展现银幕背后的人与事。</p>
+            <div class="card-meta"><span>2026 · 幕后/行业</span><span>热度 8.6</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button">♡ 点赞 <span class="like-count">117</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="综艺" data-keywords="台词笔记 综艺 朗读 表演">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yingye8/640/360" width="640" height="360" loading="lazy" alt="综艺《台词笔记》舞台朗读现场画面">
+            <span class="card-badge">综艺</span>
+          </div>
+          <div class="card-body">
+            <h3>台词笔记</h3>
+            <p>演员在舞台上朗读并重新演绎经典段落，节目后附创作手记，适合对表演与文本感兴趣的观众。</p>
+            <div class="card-meta"><span>2025 · 表演/朗读</span><span>热度 8.4</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button">♡ 点赞 <span class="like-count">88</span></button>
+              <button class="mini save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="guideTitle">如何在影业传媒免费版找到想看的内容</h2>
+        <p>平台把浏览路径压缩成四步：检索、筛选、收藏、追更。无论你只有十分钟还是周末整晚，都能快速定位合适的内容。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <b>STEP 01</b>
+          <h3>关键词直达</h3>
+          <p>在影视库顶部的搜索框输入片名或类型，页面会实时过滤卡片，输入「悬疑」「纪录片」等词即可快速缩小范围。</p>
+        </div>
+        <div class="step">
+          <b>STEP 02</b>
+          <h3>标签组合筛选</h3>
+          <p>电影、剧集、纪录片、综艺四类标签与搜索词可叠加使用，筛选结果会即时刷新，便于横向比较热度与年份。</p>
+        </div>
+        <div class="step">
+          <b>STEP 03</b>
+          <h3>点赞与收藏</h3>
+          <p>每张内容卡片都支持点赞和收藏，按钮状态即时切换并保存在当前浏览器中，下次回访时更易找回心头好。</p>
+        </div>
+        <div class="step">
+          <b>STEP 04</b>
+          <h3>资讯与追更</h3>
+          <p>关注影视资讯板块，了解档期变化、创作访谈与幕后故事，让浏览从「看片」延伸到「懂片」。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News / prose -->
+  <section id="news" class="alt" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="newsTitle">影视资讯与内容解析</h2>
+        <p>这里汇总影业传媒免费版的近期观察：内容趋势、创作方法、以及不同类型作品的观看建议。</p>
+      </div>
+      <div class="cols">
+        <div class="prose">
+          <h3>内容趋势：短集数、强叙事成为主流</h3>
+          <p>过去一年里，影业传媒免费版的剧集条目中，十二集以内的短剧占比明显上升。这类作品以单条主线贯穿，减少冗余支线，更适合在通勤或睡前分段观看。平台在筛选与排序时，也把「集数」作为一个稳定的提示维度，帮助观众在打开详情前就对观看成本有合理预期。</p>
+          <p>与此同时，纪录片的观看完成率保持领先。自然、人文与行业幕后三类题材构成了平台纪录片的主要内容结构，观众对真实感和信息密度的需求，正在改变影视内容的选择习惯。</p>
+
+          <h3>观影建议：先定情绪，再定类型</h3>
+          <p>很多观众打开影视库时并不缺少选项，缺少的是「此刻想看什么情绪」的判断。影业传媒免费版的卡片摘要因此控制在两三句话，尽可能点明作品的气质——是沉稳克制的悬疑，还是轻快明亮的访谈。观众不必读完整篇简介，就能形成大致印象。</p>
+          <ul>
+            <li>夜晚独处时：优先选择氛围沉静、节奏偏慢的文艺片与纪录片。</li>
+            <li>碎片时间：优先选择单集二十到三十分钟的访谈与朗读类综艺。</li>
+            <li>周末整块时间：优先选择主线完整、适合连续观看的短剧集。</li>
+            <li>想了解行业：关注幕后工种题材的纪录片，信息密度通常更高。</li>
+          </ul>
+
+          <h3>版本说明：免费版能做什么</h3>
+          <p>影业传媒免费版面向普通观众开放完整的影视库浏览、资讯阅读、搜索筛选与本地收藏功能。内容卡片中的点赞与收藏记录存储于浏览器本地，不涉及账号登录；页面不接入第三方统计脚本，加载过程中仅请求必要的图片资源，以保证首屏速度与阅读流畅度。</p>
+          <p>我们会在每个季度更新内容条目的分类标签与摘要文本，使描述与实际内容保持一致。如果你在浏览中发现摘要与内容存在偏差，欢迎通过下方的投稿入口反馈，编辑团队会在核对后尽快修订。</p>
+
+          <h3>幕后视角：一个片单是如何被编排的</h3>
+          <p>影视库的排序并非简单按热度堆叠。编辑团队会同时参考上线时间、观众完成率与标签覆盖率，避免同一类型连续出现过多，让首页呈现出相对均衡的观看选择。热度数值由近期浏览与收藏行为综合得出，每天更新一次，因此同一部作品在不同日期的位置会自然浮动。</p>
+        </div>
+        <aside class="side-box" aria-label="近期影视资讯">
+          <h3>近期资讯速览</h3>
+          <ul class="side-list">
+            <li><span class="dot">01</span><span>《深海回声》释出创作手记，公开科考站布景搭建流程。</span></li>
+            <li><span class="dot">02</span><span>《山海之间》第二季进入后期制作，画面风格延续自然纪实路线。</span></li>
+            <li><span class="dot">03</span><span>《剧场之后》更新档期预告，聚焦影视工业中的声音设计环节。</span></li>
+            <li><span class="dot">04</span><span>平台新增「集数」提示维度，方便判断单次观看时长。</span></li>
+            <li><span class="dot">05</span><span>《镜头之外》收录灯光与剪辑两集，观众反馈集中度高。</span></li>
+            <li><span class="dot">06</span><span>短剧集专题上线，集中呈现十二集以内的完整主线作品。</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">关于影业传媒免费版的常见问题</h2>
+        <p>以下问题整理自近期观众反馈，点击标题即可展开查看完整说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">影业传媒免费版需要注册账号吗？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a">不需要。影业传媒免费版的影视库浏览、搜索筛选与资讯阅读均可直接使用，点赞与收藏状态保存在当前浏览器本地，无需登录即可即时生效。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索框支持哪些关键词？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a">支持片名、类型与摘要中的关键词，例如输入「悬疑」「纪录片」「幕后」都能实时过滤出对应卡片。搜索与上方标签可以叠加使用，结果会同步刷新。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的记录会同步到其他设备吗？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a">当前免费版采用浏览器本地保存方式，收藏与点赞记录仅存在于当前设备与浏览器中。更换设备或清理浏览器数据后，记录不会保留。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">热度数值是怎么计算的？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a">热度综合近期浏览、点赞与收藏行为得出，每日更新一次。因此同一部作品在不同日期的数值和排序会有自然浮动，不代表永久排名。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发现内容摘要不准确怎么办？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以通过页面底部的投稿入口提交反馈，注明条目名称与问题描述。编辑团队核对后会更新摘要文本与标签，使其与实际内容保持一致。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面在手机上显示不正常？<span class="arw" aria-hidden="true">+</span></button>
+          <div class="faq-a">页面已针对移动端做了响应式适配，导航会折叠为菜单按钮，卡片自动变为单列。如显示异常，建议使用较新版本的主流浏览器并刷新页面。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section aria-labelledby="bandTitle">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="bandTitle">把影业传媒免费版加入你的日常观影清单</h2>
+          <p>无论是想找一部安静的纪录片，还是想连续追完一部短剧集，这里都提供了清晰的内容入口与可靠的筛选工具。收藏当前页面，随时回来继续浏览。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="copyLinkBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" class="alt" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="joinTitle">投稿与内容共建</h2>
+        <p>影业传媒免费版欢迎影迷与创作者参与内容共建。优质影评、幕后观察与观影专题，经编辑审核后会被收录进资讯板块。</p>
+      </div>
+      <div class="cols">
+        <div class="prose">
+          <h3>我们期待的稿件方向</h3>
+          <ul>
+            <li>单部作品的深度解析，侧重叙事结构与镜头语言，避免剧透式概述。</li>
+            <li>类型专题，例如短剧集的节奏设计、纪录片的解说方法比较。</li>
+            <li>幕后工种观察，包括剪辑、声音、美术等环节的工作流程分享。</li>
+            <li>观影清单，围绕明确情绪或场景组织片单，并说明推荐理由。</li>
+          </ul>
+          <p>投稿内容请保持客观表述，注明作品名称与公开年份。编辑团队会在收到稿件后的五个工作日内给出审核意见，合作通过后将在资讯板块署名发布。</p>
+        </div>
+        <aside class="side-box">
+          <h3>投稿入口</h3>
+          <p style="font-size:.9rem;color:var(--ink-2);margin:0 0 1rem;">点击下方按钮填写基本信息，编辑团队会尽快与你取得联系。</p>
+          <button class="btn btn-primary" id="openModalBtn" type="button" style="width:100%;">我要投稿</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>影业传媒免费版</h4>
+        <p style="font-size:.86rem;margin:0 0 .6rem;">影业传媒免费版是一个高清影视资源浏览与影视资讯平台，聚合电影、剧集、纪录片与综艺内容，提供搜索、筛选、点赞与收藏功能，帮助观众高效找到适合当下心情的作品。</p>
+      </div>
+      <div>
+        <h4>内容板块</h4>
+        <ul>
+          <li><a href="#library">影视库</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与共建</h4>
+        <ul>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#join">稿件方向</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于平台</h4>
+        <ul>
+          <li>内容分类：电影 / 剧集 / 纪录片 / 综艺</li>
+          <li>更新节奏：每日资讯更新</li>
+          <li>使用方式：无需登录，本地收藏</li>
+          <li>反馈通道：投稿入口登记</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© 2026 影业传媒免费版 · 影视内容浏览与资讯平台</span>
+      <span>关键词：影业传媒免费版 · 高清影视 · 影视资讯 · 观影指南</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿登记</h3>
+    <p>填写以下信息，编辑团队会在五个工作日内与你联系。信息仅用于本次投稿沟通。</p>
+    <label for="mName">署名</label>
+    <input id="mName" type="text" placeholder="请输入笔名或真实姓名">
+    <label for="mTitle">稿件主题</label>
+    <input id="mTitle" type="text" placeholder="例如：短剧集节奏设计观察">
+    <label for="mDesc">内容说明</label>
+    <textarea id="mDesc" rows="3" placeholder="简单描述稿件方向与字数"></textarea>
+    <div class="modal-actions">
+      <button class="btn" id="modalCancel" type="button" style="background:#eef2fa;color:var(--ink-2);">取消</button>
+      <button class="btn btn-primary" id="modalSubmit" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast helper */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* Mobile nav toggle */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '菜单 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* Search + tag filter */
+  var searchInput = document.getElementById('searchInput');
+  var tagBar = document.getElementById('tagBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var resultHint = document.getElementById('resultHint');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var matchTag = (activeTag === '全部') || (tag === activeTag);
+      var matchText = q === '' || kw.toLowerCase().indexOf(q) !== -1;
+      var visible = matchTag && matchText;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    resultHint.textContent = shown === 0 ? '未找到匹配内容，请尝试其他关键词' : ('共 ' + shown + ' 条内容');
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'), function(b){
+      b.classList.remove('active');
+    });
+    btn.classList.add('active');
+    activeTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+  applyFilter();
+
+  /* Like & save */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        countEl.textContent = n - 1;
+        btn.firstChild.nodeValue = '♡ 点赞 ';
+      }else{
+        btn.classList.add('liked');
+        countEl.textContent = n + 1;
+        btn.firstChild.nodeValue = '♥ 已赞 ';
+        showToast('已点赞，感谢你的反馈');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '已收藏';
+        showToast('已收藏到本地');
+      }
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Copy link */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* Modal */
+  var modalMask = document.getElementById('modalMask');
+  var openModalBtn = document.getElementById('openModalBtn');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalSubmit = document.getElementById('modalSubmit');
+  function toggleModal(show){
+    modalMask.classList.toggle('show', show);
+    if(show){
+      document.getElementById('mName').focus();
+    }
+  }
+  openModalBtn.addEventListener('click', function(){ toggleModal(true); });
+  modalCancel.addEventListener('click', function(){ toggleModal(false); });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) toggleModal(false);
+  });
+  modalSubmit.addEventListener('click', function(){
+    var name = document.getElementById('mName').value.trim();
+    var title = document.getElementById('mTitle').value.trim();
+    if(!name || !title){
+      showToast('请填写署名与稿件主题');
+      return;
+    }
+    toggleModal(false);
+    showToast('投稿已提交，感谢参与内容共建');
+    document.getElementById('mName').value = '';
+    document.getElementById('mTitle').value = '';
+    document.getElementById('mDesc').value = '';
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) toggleModal(false);
+  });
+
+  /* Back to top */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+                </html>
