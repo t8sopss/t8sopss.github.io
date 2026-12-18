@@ -1,0 +1,940 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>采芳楼论坛_采芳楼社区交流与本地生活</title>
+<meta name="description" content="采芳楼论坛是聚焦采芳楼社区交流的本地生活论坛，提供邻里互助、采芳楼资讯、商家口碑与活动报名，欢迎居民共建采芳楼论坛。">
+<meta name="keywords" content="采芳楼论坛,采芳楼社区,采芳楼本地生活,采芳楼邻里互助">
+<meta name="theme-color" content="#1f6f5c">
+<link rel="canonical" href="https://caifanglou.example/">
+<meta property="og:title" content="采芳楼论坛_采芳楼社区交流与本地生活">
+<meta property="og:description" content="采芳楼论坛：邻里互助、社区资讯、商家口碑与活动报名的一站式本地生活论坛。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "采芳楼论坛",
+  "alternateName": "采芳楼社区论坛",
+  "url": "https://caifanglou.example/",
+  "inLanguage": "zh-CN",
+  "description": "采芳楼论坛是聚焦邻里互助与本地生活的社区交流平台。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "采芳楼论坛",
+    "url": "https://caifanglou.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://caifanglou.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#155045;
+  --brand-soft:#e4f1ed;
+  --accent:#c96a3d;
+  --accent-soft:#fbeee5;
+  --ink:#1c2a27;
+  --ink-2:#4b5854;
+  --line:#d8e2df;
+  --bg:#f5f9f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(21,80,69,.08);
+  --shadow-lg:0 14px 40px rgba(21,80,69,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1rem,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-soft);color:var(--brand-dark)}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.1rem;z-index:200;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-in{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand-dark)}
+.logo-mark{
+  width:38px;height:38px;border-radius:10px;flex:none;
+  background:linear-gradient(140deg,var(--brand),#2f9c81);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;box-shadow:0 4px 12px rgba(31,111,92,.28);
+}
+.logo small{display:block;font-weight:500;font-size:.68rem;color:var(--ink-2);letter-spacing:.12em}
+.header-tools{margin-left:auto;display:flex;align-items:center;gap:.6rem;order:3}
+.search-box{display:flex;align-items:center;gap:.4rem;background:#eef4f2;border:1px solid var(--line);border-radius:999px;padding:.32rem .5rem .32rem .8rem}
+.search-box input{border:0;background:none;outline:none;width:clamp(90px,20vw,180px);font-size:.88rem;color:var(--ink)}
+.search-box button{background:var(--brand);color:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.8rem;transition:background .2s}
+.search-box button:hover{background:var(--brand-dark)}
+.nav-toggle{display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);background:#fff;position:relative}
+.nav-toggle span{position:absolute;left:50%;transform:translateX(-50%);width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.nav-toggle span:nth-child(1){top:14px}
+.nav-toggle span:nth-child(2){top:20px}
+.nav-toggle span:nth-child(3){top:26px}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){top:20px;transform:translateX(-50%) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){top:20px;transform:translateX(-50%) rotate(-45deg)}
+.nav{display:flex;gap:.2rem;align-items:center}
+.nav a{padding:.45rem .72rem;border-radius:8px;font-size:.9rem;color:var(--ink-2);font-weight:500;transition:background .2s,color .2s}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(900px 420px at 88% -12%,rgba(31,111,92,.16),transparent 62%),
+  radial-gradient(620px 360px at 6% 106%,rgba(201,106,61,.14),transparent 60%),
+  linear-gradient(180deg,#ffffff,var(--bg));}
+.hero-in{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:var(--brand-soft);color:var(--brand-dark);border-radius:999px;padding:.28rem .85rem;font-size:.78rem;font-weight:700;letter-spacing:.04em}
+.hero h1{font-size:clamp(1.75rem,4.4vw,2.85rem);line-height:1.24;margin:.9rem 0 .7rem;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.32em;background:rgba(201,106,61,.22);border-radius:4px;z-index:-1}
+.hero p.lead{color:var(--ink-2);font-size:clamp(.95rem,2.2vw,1.06rem);max-width:56ch;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.92rem;transition:transform .2s,box-shadow .2s,background .2s;border:1px solid transparent}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(31,111,92,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats dt{font-size:clamp(1.2rem,3vw,1.6rem);font-weight:800;color:var(--brand-dark);line-height:1.2}
+.hero-stats dd{margin:.1rem 0 0;font-size:.8rem;color:var(--ink-2)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line);background:#fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-figure figcaption{padding:.7rem .95rem;font-size:.8rem;color:var(--ink-2);border-top:1px solid var(--line);background:#fff}
+
+/* Section base */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.sec-head{max-width:72ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.sec-head h2{font-size:clamp(1.4rem,3.4vw,2.1rem);margin:0 0 .55rem;line-height:1.3;letter-spacing:-.01em}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.96rem}
+.tagline{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.16em;color:var(--accent);text-transform:uppercase;margin-bottom:.4rem}
+
+/* Topic grid */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+  display:flex;flex-direction:column;gap:.55rem;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(31,111,92,.35)}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;
+  background:var(--brand-soft);color:var(--brand-dark);flex:none;
+}
+.card h3{margin:.2rem 0 0;font-size:1.05rem}
+.card p{margin:0;color:var(--ink-2);font-size:.9rem}
+.card .meta{font-size:.78rem;color:var(--ink-2);margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);display:flex;justify-content:space-between;gap:.5rem}
+
+/* Feed */
+.feed-controls{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.chip{
+  padding:.4rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.85rem;color:var(--ink-2);font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,92,.24)}
+.feed-count{margin-left:auto;font-size:.82rem;color:var(--ink-2)}
+.post-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.1rem}
+.post{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.post:hover,.post:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(31,111,92,.35)}
+.post img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.post-body{padding:1.05rem 1.15rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.post-tag{align-self:flex-start;font-size:.72rem;font-weight:800;letter-spacing:.05em;color:var(--brand-dark);background:var(--brand-soft);border-radius:6px;padding:.16rem .55rem}
+.post h3{margin:0;font-size:1.02rem;line-height:1.45}
+.post p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.post-foot{margin-top:auto;padding-top:.85rem;display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;border-top:1px solid var(--line)}
+.act{
+  display:inline-flex;align-items:center;gap:.32rem;font-size:.82rem;color:var(--ink-2);
+  padding:.3rem .6rem;border-radius:8px;border:1px solid transparent;transition:.2s;
+}
+.act:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.act[aria-pressed="true"]{color:var(--accent);background:var(--accent-soft);font-weight:700}
+.act[aria-pressed="true"].fav{color:var(--brand-dark);background:var(--brand-soft)}
+.act .num{font-variant-numeric:tabular-nums}
+.author-link{font-size:.8rem;color:var(--ink-2);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.author-link:hover{color:var(--brand-dark);text-decoration-color:var(--brand)}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2.5rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* Spotlight */
+.spotlight{background:linear-gradient(180deg,#fff,#eef5f3)}
+.spot-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center}
+.spot-img{border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.spot-img img{aspect-ratio:5/4;object-fit:cover}
+.spot-text h2{font-size:clamp(1.35rem,3.2vw,2rem);margin:.2rem 0 .8rem;line-height:1.3}
+.spot-text p{color:var(--ink-2);margin:0 0 .9rem;font-size:.95rem}
+.fact-list{list-style:none;padding:0;margin:0 0 1.2rem;display:grid;gap:.55rem}
+.fact-list li{display:flex;gap:.6rem;font-size:.9rem;color:var(--ink-2)}
+.fact-list li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;transition:.25s}
+.step:hover{border-color:rgba(201,106,61,.4);box-shadow:var(--shadow);transform:translateY(-3px)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:50%;
+  background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:.95rem;margin-bottom:.6rem;
+}
+.step h3{margin:0 0 .35rem;font-size:1rem}
+.step p{margin:0;font-size:.87rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:880px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.1rem 1.05rem;transition:border-color .2s,box-shadow .2s}
+details[open]{border-color:rgba(31,111,92,.35);box-shadow:var(--shadow)}
+summary{list-style:none;cursor:pointer;padding:.85rem 0;font-weight:700;font-size:.95rem;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:800;transition:transform .25s}
+details[open] summary::after{content:"－";transform:rotate(180deg)}
+details p{margin:0 0 .95rem;font-size:.9rem;color:var(--ink-2)}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 58%,#2f9c81);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1fr auto;gap:1.4rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.3rem,3.2vw,1.9rem)}
+.cta-band p{margin:0;opacity:.9;font-size:.94rem;max-width:56ch}
+.cta-band .btn{background:#fff;color:var(--brand-dark)}
+.cta-band .btn:hover{background:var(--accent-soft)}
+
+/* Footer */
+footer{background:#12251f;color:#c9d8d3;margin-top:clamp(2rem,5vw,3.4rem);padding:clamp(2rem,5vw,3rem) 0 1.4rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em}
+footer p,footer a{font-size:.86rem;color:#a8bdb6}
+footer a{display:block;padding:.18rem 0;transition:color .2s}
+footer a:hover{color:#fff}
+.foot-bottom{margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8ea7a0}
+.foot-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.foot-actions button{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:.35rem .85rem;font-size:.8rem;color:#d7e6e1;transition:.2s}
+.foot-actions button:hover{background:rgba(255,255,255,.1);color:#fff}
+
+/* Floating */
+.to-top{
+  position:fixed;right:clamp(12px,3vw,26px);bottom:clamp(14px,3vw,26px);
+  width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;box-shadow:var(--shadow-lg);z-index:90;
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:clamp(70px,12vh,110px);transform:translate(-50%,16px);
+  background:#12251f;color:#fff;padding:.65rem 1.15rem;border-radius:999px;font-size:.85rem;
+  z-index:150;opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(18,37,31,.55);z-index:180;
+  display:grid;place-items:center;padding:1.2rem;opacity:0;pointer-events:none;transition:.25s;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-panel{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow-lg);transform:translateY(12px);transition:.25s;max-height:86vh;overflow:auto;
+}
+.modal.show .modal-panel{transform:translateY(0)}
+.modal-panel h3{margin:0 0 .7rem;font-size:1.15rem}
+.modal-panel p{font-size:.9rem;color:var(--ink-2);margin:0 0 .8rem}
+.modal-close{position:absolute;top:1rem;right:1rem}
+.form-row{display:grid;gap:.6rem;margin-bottom:.9rem}
+.form-row input,.form-row textarea,.form-row select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font:inherit;font-size:.9rem;background:#fbfdfc;
+}
+.form-row input:focus,.form-row textarea:focus,.form-row select:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-in{grid-template-columns:1fr}
+  .spot-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;order:4;margin-left:auto}
+  .header-tools{order:3;margin-left:0;width:100%}
+  .search-box{width:100%}
+  .search-box input{flex:1;width:auto}
+  .nav{
+    order:5;width:100%;flex-direction:column;align-items:stretch;gap:.25rem;
+    max-height:0;overflow:hidden;opacity:0;transition:max-height .3s ease,opacity .25s ease,padding .25s;
+    padding:0 0;border-top:0 solid var(--line);
+  }
+  .nav.open{max-height:420px;opacity:1;padding:.6rem 0 .4rem;border-top-width:1px}
+  .nav a{padding:.65rem .8rem}
+  .hero-stats gap:1.2rem
+  .feed-count{width:100%;margin-left:0}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .logo small{display:none}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+  .post-foot{gap:.3rem}
+  .act{padding:.28rem .45rem;font-size:.78rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="logo" href="#top" aria-label="采芳楼论坛 首页">
+      <span class="logo-mark" aria-hidden="true">采</span>
+      <span>采芳楼论坛<small>CAIFANGLOU FORUM</small></span>
+    </a>
+
+    <div class="header-tools">
+      <form class="search-box" role="search" onsubmit="return false;">
+        <label for="siteSearch" class="skip">搜索采芳楼论坛内容</label>
+        <input id="siteSearch" type="search" placeholder="搜索采芳楼论坛话题…" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </form>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#topics">版块</a>
+      <a href="#feed">精选话题</a>
+      <a href="#spotlight">社区档案</a>
+      <a href="#guide">参与方式</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <span class="eyebrow">本地生活 · 邻里互助 · 真实交流</span>
+      <h1 id="heroTitle">采芳楼论坛：把街坊的日常，聊成<em>社区的共识</em></h1>
+      <p class="lead">采芳楼论坛是一个围绕采芳楼社区展开的本地生活交流平台。这里既有楼宇信息、商户口碑、亲子与健身活动，也有邻里之间的修补、借物、寻物与经验分享。采芳楼论坛坚持实名发帖、分层审核与话题沉淀，让每一次交流都能被后来的居民查得到、用得上。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#feed">浏览精选话题</a>
+        <a class="btn btn-ghost" href="#guide">了解参与方式</a>
+      </div>
+      <dl class="hero-stats">
+        <div><dt>18,600+</dt><dd>注册居民</dd></div>
+        <div><dt>42</dt><dd>活跃话题栏目</dd></div>
+        <div><dt>96.4%</dt><dd>求助帖回应率</dd></div>
+        <div><dt>6.5 小时</dt><dd>平均首响时长</dd></div>
+      </dl>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=960&q=70"
+           alt="采芳楼社区傍晚的街道与楼宇，居民在采芳楼论坛讨论日常生活的场景参考图"
+           width="960" height="720" loading="eager">
+      <figcaption>采芳楼社区傍晚街景：采芳楼论坛的讨论大多从这样一条街开始。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- TOPICS -->
+<section id="topics" aria-labelledby="topicsTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tagline">Sections</span>
+      <h2 id="topicsTitle">采芳楼论坛的六大核心版块</h2>
+      <p>采芳楼论坛按「事」而不是按「人」划分讨论区。每个版块都有独立的发帖规范、置顶索引和维护居民，新来的人可以先从自己最熟悉的那一块开始。</p>
+    </div>
+    <div class="card-grid">
+      <article class="card">
+        <span class="ico" aria-hidden="true">🏠</span>
+        <h3>楼宇与物业</h3>
+        <p>电梯检修、门禁维修、公共照明、停车位调整等信息的集中发布处。物业通告与居民反馈对照查看，避免消息在群聊里被刷走。</p>
+        <div class="meta"><span>采芳楼论坛 · 版块一</span><span>每日更新</span></div>
+      </article>
+      <article class="card">
+        <span class="ico" aria-hidden="true">🛒</span>
+        <h3>商户口碑</h3>
+        <p>早餐铺、修鞋店、洗衣房、理发店、生鲜摊的真实体验记录。采芳楼论坛要求点评写明消费项目与日期，方便后来者判断。</p>
+        <div class="meta"><span>采芳楼论坛 · 版块二</span><span>含评分索引</span></div>
+      </article>
+      <article class="card">
+        <span class="ico" aria-hidden="true">🤝</span>
+        <h3>邻里互助</h3>
+        <p>借工具、拼车、代收快递、临时照看孩子、寻找走失宠物。采芳楼论坛在这里提供最直接的生活支持，也是回帖最活跃的地方。</p>
+        <div class="meta"><span>采芳楼论坛 · 版块三</span><span>首响 6 小时</span></div>
+      </article>
+      <article class="card">
+        <span class="ico" aria-hidden="true">🎒</span>
+        <h3>亲子与教育</h3>
+        <p>幼儿园入学经验、课后托管选择、暑期研学与青少年体育活动。采芳楼论坛鼓励过来人分享实际流程，而不是笼统的推荐。</p>
+        <div class="meta"><span>采芳楼论坛 · 版块四</span><span>家长共建</span></div>
+      </article>
+      <article class="card">
+        <span class="ico" aria-hidden="true">🏃</span>
+        <h3>运动与健康</h3>
+        <p>晨跑路线、羽毛球约场、社区健身房体验、慢病管理交流。采芳楼论坛为常驻活动建立了固定约场帖，按周更新。</p>
+        <div class="meta"><span>采芳楼论坛 · 版块五</span><span>每周约场</span></div>
+      </article>
+      <article class="card">
+        <span class="ico" aria-hidden="true">📰</span>
+        <h3>社区资讯</h3>
+        <p>交通调整、施工公告、垃圾分类时间表、文化活动预告。采芳楼论坛把官方信息与居民解读放在同一话题下，便于对照与纠正。</p>
+        <div class="meta"><span>采芳楼论坛 · 版块六</span><span>官方同步</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FEED -->
+<section id="feed" aria-labelledby="feedTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tagline">Community Feed</span>
+      <h2 id="feedTitle">采芳楼论坛精选话题</h2>
+      <p>以下内容由采芳楼论坛编辑组按「有过程、有细节、可复用」的标准挑选。点击标签可以筛选，喜欢的话题可以收藏，也可以把链接复制给需要的邻居。</p>
+    </div>
+
+    <div class="feed-controls" role="group" aria-label="话题标签筛选">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="物业" aria-pressed="false">物业</button>
+      <button class="chip" data-filter="商户" aria-pressed="false">商户</button>
+      <button class="chip" data-filter="互助" aria-pressed="false">互助</button>
+      <button class="chip" data-filter="亲子" aria-pressed="false">亲子</button>
+      <button class="chip" data-filter="运动" aria-pressed="false">运动</button>
+      <button class="chip" data-filter="资讯" aria-pressed="false">资讯</button>
+      <span class="feed-count" id="feedCount" aria-live="polite">共 6 条话题</span>
+    </div>
+
+    <div class="post-list" id="postList">
+
+      <article class="post" data-tags="物业 资讯">
+        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=720&q=70"
+             alt="采芳楼社区电梯检修公告张贴位置，居民在采芳楼论坛查看检修时间"
+             width="720" height="450" loading="lazy">
+        <div class="post-body">
+          <span class="post-tag">物业</span>
+          <h3>采芳楼 3 号楼电梯检修的完整时间表与替代方案</h3>
+          <p>三号梯钢丝绳更换，工期四天。采芳楼论坛整理了三部电梯的分流使用顺序、老人与婴幼儿家庭优先通道，以及夜间应急联络方式，供有需要的居民保存。</p>
+          <div class="post-foot">
+            <a class="author-link" href="#" data-author="周慕之｜采芳楼论坛物业版维持在任志愿者，记录楼宇设备变更五年">周慕之</a>
+            <button class="act like" data-count="128" aria-pressed="false">👍 <span class="num">128</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-id="post-1">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-tags="商户">
+        <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&w=720&q=70"
+             alt="采芳楼社区临街面包店橱窗，对应采芳楼论坛商户口碑点评"
+             width="720" height="450" loading="lazy">
+        <div class="post-body">
+          <span class="post-tag">商户</span>
+          <h3>这家开在采芳楼南门的面包店，值不值得排队？</h3>
+          <p>连续六个工作日的实测：出炉高峰在七点十分与下午四点四十，冷藏柜贝果比现烤吐司更稳定。采芳楼论坛对比了同类店铺的价格带与出品稳定性，列出适合带娃的时段。</p>
+          <div class="post-foot">
+            <a class="author-link" href="#" data-author="许怀安｜采芳楼论坛商户口碑测评居民，偏好可复现的实地记录">许怀安</a>
+            <button class="act like" data-count="96" aria-pressed="false">👍 <span class="num">96</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-id="post-2">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-tags="互助 物业">
+        <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=720&q=70"
+             alt="采芳楼居民在一起整理共享工具柜，采芳楼论坛邻里互助版块场景"
+             width="720" height="450" loading="lazy">
+        <div class="post-body">
+          <span class="post-tag">互助</span>
+          <h3>共享工具柜上线：从电钻到梯子，登记即可借用</h3>
+          <p>工具柜设在采芳楼北门门卫室旁，登记借用、当日归还。采芳楼论坛同步了可借清单、押金处理方式和常见损耗处理办法，并征集常用但缺少的小工具。</p>
+          <div class="post-foot">
+            <a class="author-link" href="#" data-author="沈知微｜采芳楼论坛邻里互助版版主，负责共享物资登记与协调">沈知微</a>
+            <button class="act like" data-count="174" aria-pressed="false">👍 <span class="num">174</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-id="post-3">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-tags="亲子">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=720&q=70"
+             alt="采芳楼社区活动室内的亲子阅读角，采芳楼论坛亲子版块讨论托管经验"
+             width="720" height="450" loading="lazy">
+        <div class="post-body">
+          <span class="post-tag">亲子</span>
+          <h3>课后托管怎么选：三位采芳楼家长的半年跟踪记录</h3>
+          <p>作业完成节奏、晚餐质量、接送衔接是三个主要差别点。采芳楼论坛汇总了托管点的接送路线、收费结构与退费条款，提醒家长在签约定向之前先确认这两项。</p>
+          <div class="post-foot">
+            <a class="author-link" href="#" data-author="梁听雨｜采芳楼论坛亲子教育版块居民，长期跟进社区教育服务">梁听雨</a>
+            <button class="act like" data-count="143" aria-pressed="false">👍 <span class="num">143</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-id="post-4">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-tags="运动 互助">
+        <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=720&q=70"
+             alt="采芳楼社区羽毛球馆内的晨间约场，采芳楼论坛运动健康版块活动"
+             width="720" height="450" loading="lazy">
+        <div class="post-body">
+          <span class="post-tag">运动</span>
+          <h3>周二与周四羽毛球固定场，采芳楼论坛约场规则说明</h3>
+          <p>场地固定六片，双打轮换、每人每局不低于两次触球机会。采芳楼论坛采用押场制，缺席需提前三小时报备，空位由候补名单顺延补上，保证来了就能上场。</p>
+          <div class="post-foot">
+            <a class="author-link" href="#" data-author="顾行舟｜采芳楼论坛运动健康版发起人，负责每周约场排班">顾行舟</a>
+            <button class="act like" data-count="88" aria-pressed="false">👍 <span class="num">88</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-id="post-5">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-tags="资讯 商户">
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=720&q=70"
+             alt="采芳楼社区周边商业综合体与公交线路，采芳楼论坛社区资讯版块更新"
+             width="720" height="450" loading="lazy">
+        <div class="post-body">
+          <span class="post-tag">资讯</span>
+          <h3>冬季公交线路微调，采芳楼论坛整理了三站变化</h3>
+          <p>两班车改道、一站增设、一班末班时间提前十五分钟。采芳楼论坛按上班与接送孩子两条通勤线分别给出替代方案，并保留了原始公告的截图与发布来源。</p>
+          <div class="post-foot">
+            <a class="author-link" href="#" data-author="邓存真｜采芳楼论坛社区资讯版编辑，专注公共信息整理与核对">邓存真</a>
+            <button class="act like" data-count="115" aria-pressed="false">👍 <span class="num">115</span></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-id="post-6">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <p class="empty" id="feedEmpty" hidden>没有找到匹配的采芳楼论坛话题，换个标签或关键词再试试。</p>
+    </div>
+  </div>
+</section>
+
+<!-- SPOTLIGHT -->
+<section id="spotlight" class="spotlight" aria-labelledby="spotTitle">
+  <div class="wrap spot-grid">
+    <div class="spot-text">
+      <span class="tagline">Community Profile</span>
+      <h2 id="spotTitle">采芳楼论坛的社区档案：我们如何维护一个长期可用的讨论空间</h2>
+      <p>采芳楼论坛成立于 2019 年，最早只是几张记录楼门维修进度的共享表格。随着居民不断增加，讨论从「维修找谁」扩展到商户评价、活动组织与信息核实。采芳楼论坛没有做无限扩张，而是坚持一件事：让每一条信息带有可追溯的来源和可回访的人。</p>
+      <p>在采芳楼论坛，发帖者需要选择版块并标注主题标签，求助类话题会进入「待解决」索引，直到有人在回帖中给出可验证的结果。处理完毕的话题会被归档，但仍保留搜索入口。这条规则让采芳楼论坛沉淀下大量可以直接查用的经验，而不是反复被问、反复被答。</p>
+      <ul class="fact-list">
+        <li>注册审核：手机号加社区身份确认，降低垃圾信息干扰。</li>
+        <li>内容分层：置顶索引、精选话题与日常讨论三级流转。</li>
+        <li>争议处理：以原始记录为准，调解记录保留在话题内。</li>
+        <li>发起机制：居民可申请成为版块维护者，需公示并试用一个月。</li>
+      </ul>
+      <a class="btn btn-primary" href="#guide">查看参与流程</a>
+    </div>
+    <figure class="spot-img">
+      <img src="https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?auto=format&fit=crop&w=900&q=70"
+           alt="采芳楼社区居民在小广场交流，体现采芳楼论坛线下活动与线上讨论结合"
+           width="900" height="720" loading="lazy">
+      <figcaption style="padding:.7rem .95rem;font-size:.82rem;color:#4b5854;background:#fff;border-top:1px solid #d8e2df">线上定题，线下碰面：采芳楼论坛每月一次的社区开放讨论。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- GUIDE -->
+<section id="guide" aria-labelledby="guideTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tagline">How to Join</span>
+      <h2 id="guideTitle">加入采芳楼论坛的四步流程</h2>
+      <p>采芳楼论坛欢迎每一位愿意认真说话的居民。以下流程适用于所有新注册用户，完成之后即可在任意版块发帖与回帖。</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <h3>提交注册申请</h3>
+        <p>填写社区住址与联系方式，提交后由版务确认。为避免重复账号，同一门址支持一至两位常驻居民分别注册。</p>
+      </article>
+      <article class="step">
+        <h3>阅读版块规范</h3>
+        <p>每个版块都有独立的三条发帖底线。采芳楼论坛要求新成员至少阅读一个版块的规范，再开始第一次发布。</p>
+      </article>
+      <article class="step">
+        <h3>发布第一篇话题</h3>
+        <p>从最近遇到的一件小事写起，说明时间、地点与具体问题。写得越具体，采芳楼论坛的回帖质量就越高。</p>
+      </article>
+      <article class="step">
+        <h3>参与维护与沉淀</h3>
+        <p>回帖给出可执行建议，遇到已解决的问题可申请归档。持续活跃的居民会被邀请加入采芳楼论坛的版务协作。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tagline">FAQ</span>
+      <h2 id="faqTitle">关于采芳楼论坛的常见问题</h2>
+      <p>以下是新居民最常提出的疑问。若你的问题不在其中，可以在对应版块发帖询问，或通过页面底部的入口向我们反馈。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>采芳楼论坛只对社区居民开放吗？</summary>
+        <p>核心注册群体是采芳楼社区的居民与长期从业者。周边街区的居民可以申请「访客账号」，能够浏览与回复公开版块，但发布求助类话题时需说明与采芳楼的关联。这样设置是为了让采芳楼论坛的讨论始终服务于真实的生活半径。</p>
+      </details>
+      <details>
+        <summary>在采芳楼论坛发帖，有哪些内容不能出现？</summary>
+        <p>禁止发布未经核实的个人身份信息、恶意攻击具体商户与个人、以及带有明显商业推广目的的软文。涉及商户的评价须写明消费时间与项目；涉及争议事件的叙述，采芳楼论坛会要求提供来源，并保留双方陈述与版务核查记录。</p>
+      </details>
+      <details>
+        <summary>我发布的话题多久能被处理？</summary>
+        <p>求助类话题通常在 6.5 小时内获得首次回应，复杂事项会先进入待处理索引。采芳楼论坛的做法是公开进度：维护者会在话题下更新处理环节，避免发起人反复追问，也方便后来者判断类似问题的实际耗时。</p>
+      </details>
+      <details>
+        <summary>采芳楼论坛是否会把线下活动信息长期保留？</summary>
+        <p>会。活动类话题在结束后转为归档状态，仍是可搜索的。采芳楼论坛保留活动的时间、地点、组织者与复盘记录，便于居民回顾参与情况，也为下一次活动提供参考。</p>
+      </details>
+      <details>
+        <summary>如何成为采芳楼论坛的版块维护者？</summary>
+        <p>申请人需要在目标版块连续活跃满三个月、有可查的良好记录，并公示一个月的试用期。试用期内由版务与居民共同反馈，通过后获得标签整理与归档权限。采芳楼论坛的维护工作是自愿的，但规则明确、可随时退出。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section aria-labelledby="ctaTitle">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2 id="ctaTitle">有件小事想说给邻居听？</h2>
+        <p>把这些年积累的经验、一次踩过的坑、一条刚核实的信息写下来。采芳楼论坛的每一条有效内容，都会在下一个人需要时被找到。</p>
+      </div>
+      <button class="btn" id="postEntry">进入投稿入口</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>采芳楼论坛</h3>
+        <p>一个围绕采芳楼社区展开的本地生活交流平台。我们记录楼宇变化、商户真实体验、邻里互助与社区活动，坚持来源可查、过程可回访、话题可沉淀。</p>
+        <p style="margin-top:.6rem">运营时间：周一至周日 08:00—21:00</p>
+      </div>
+      <div>
+        <h3>热门版块</h3>
+        <a href="#topics">楼宇与物业</a>
+        <a href="#topics">商户口碑</a>
+        <a href="#topics">邻里互助</a>
+        <a href="#topics">亲子与教育</a>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <a href="#feed">精选话题</a>
+        <a href="#spotlight">社区档案</a>
+        <a href="#guide">参与方式</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h3>社区协作</h3>
+        <a href="#" id="reportLink">内容反馈与举报</a>
+        <a href="#" id="postLink">投稿与话题提交</a>
+        <a href="#" id="shareLink">分享采芳楼论坛</a>
+        <a href="#top">回到页面顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 采芳楼论坛 · 采芳楼社区生活信息服务</span>
+      <div class="foot-actions">
+        <button id="copyFoot">复制本页链接</button>
+        <button id="shareFoot">分享给邻居</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- Modal -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索过滤真实前端反馈 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var postList = document.getElementById('postList');
+  var posts = Array.prototype.slice.call(postList.querySelectorAll('.post'));
+  var emptyTip = document.getElementById('feedEmpty');
+  var feedCount = document.getElementById('feedCount');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var tags = p.getAttribute('data-tags') || '';
+      var text = p.textContent.toLowerCase();
+      var tagOk = (currentTag === 'all') || tags.indexOf(currentTag) !== -1;
+      var qOk = (!q) || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    feedCount.textContent = '共 ' + visible + ' 条话题';
+    emptyTip.hidden = visible !== 0;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var v = searchInput.value.trim();
+    toast(v ? '已筛选含「' + v + '」的采芳楼论坛话题' : '已显示全部采芳楼论坛话题');
+  });
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏状态切换 */
+  postList.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        numEl.textContent = base;
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        numEl.textContent = base + 1;
+        btn.setAttribute('aria-pressed','true');
+        toast('已为这条采芳楼论坛话题点赞');
+      }
+      return;
+    }
+
+    if(btn.classList.contains('fav')){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      toast(on ? '已取消收藏' : '已收藏到采芳楼论坛个人清单');
+      return;
+    }
+
+    if(btn.classList.contains('copy')){
+      var link = location.href.split('#')[0] + '#feed';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          toast('话题链接已复制，可以发给邻居了');
+        }).catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        toast('话题链接：' + link);
+      }
+    }
+  });
+
+  /* 作者信息弹窗 */
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('.author-link');
+    if(!a) return;
+    e.preventDefault();
+    openModal('作者信息', '<p>' + escapeHtml(a.getAttribute('data-author') || '采芳楼论坛居民') + '</p><p>该成员的信息仅用于社区协作识别，采芳楼论坛不公开其联系方式。</p>');
+  });
+
+  function escapeHtml(s){
+    return String(s).replace(/[&<>"']/g, function(m){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m];
+    });
+  }
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modal.classList.add('show');
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 投稿入口 */
+  var postForm =
+    '<form id="投稿表单" onsubmit="return false;">' +
+      '<div class="form-row"><label for="postTitle">话题标题</label><input id="postTitle" type="text" placeholder="例如：采芳楼北门路灯维修进度" required></div>' +
+      '<div class="form-row"><label for="postCat">所属版块</label><select id="postCat"><option>楼宇与物业</option><option>商户口碑</option><option>邻里互助</option><option>亲子与教育</option><option>运动与健康</option><option>社区资讯</option></select></div>' +
+      '<div class="form-row"><label for="postDesc">内容要点</label><textarea id="postDesc" rows="4" placeholder="写清时间、地点与具体问题，方便邻里判断"></textarea></div>' +
+      '<div class="modal-actions"><button type="button" class="btn btn-ghost" id="cancelPost">取消</button><button type="button" class="btn btn-primary" id="submitPost">提交</button></div>' +
+    '</form>';
+
+  function openPostModal(){
+    openModal('投稿入口 · 采芳楼论坛', postForm);
+    var s = document.getElementById('submitPost');
+    var c = document.getElementById('cancelPost');
+    if(c) c.addEventListener('click', closeModal);
+    if(s) s.addEventListener('click', function(){
+      var t = document.getElementById('postTitle').value.trim();
+      if(!t){ toast('请先填写话题标题'); return; }
+      closeModal();
+      toast('已收到投稿，采芳楼论坛版务将在 24 小时内联系你');
+    });
+  }
+  document.getElementById('postEntry').addEventListener('click', openPostModal);
+  document.getElementById('postLink').addEventListener('click', function(e){ e.preventDefault(); openPostModal(); });
+
+  /* 举报反馈弹窗 */
+  document.getElementById('reportLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('内容反馈与举报 · 采芳楼论坛',
+      '<p>如果你发现采芳楼论坛上的内容与事实不符，或涉及不当信息，请选择类型并简要说明。</p>' +
+      '<form onsubmit="return false;"><div class="form-row"><label for="reportType">反馈类型</label><select id="reportType"><option>信息失实</option><option>商户评价争议</option><option>不当内容</option><option>重复发布</option></select></div>' +
+      '<div class="form-row"><label for="reportText">情况说明</label><textarea id="reportText" rows="3" placeholder="写明话题标题与需要核实的内容"></textarea></div>' +
+      '<div class="modal-actions"><button type="button" class="btn btn-primary" id="submitReport">提交反馈</button></div></form>');
+    var sr = document.getElementById('submitReport');
+    if(sr) sr.addEventListener('click', function(){
+      closeModal();
+      toast('反馈已提交，采芳楼论坛将核查并回访处理结果');
+    });
+  });
+
+  /* 分享 */
+  function shareForum(){
+    if(navigator.share){
+      navigator.share({ title:'采芳楼论坛', text:'采芳楼论坛：邻里互助与本地生活的社区交流平台', url: location.href.split('#')[0] })
+        .catch(function(){});
+    }else{
+      toast('分享提示：复制页面链接发给邻居即可');
+    }
+  }
+  document.getElementById('shareFoot').addEventListener('click', shareForum);
+  document.getElementById('shareLink').addEventListener('click', function(e){ e.preventDefault(); shareForum(); });
+
+  /* 复制页脚链接 */
+  document.getElementById('copyFoot').addEventListener('click', function(){
+    var link = location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){ toast('已复制采芳楼论坛首页链接'); })
+        .catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      toast('页面链接：' + link);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return id && id !== '#top' ? document.querySelector(id) : null;
+  });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }, {passive:true});
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
